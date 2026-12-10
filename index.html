@@ -24,7 +24,7 @@
   <section class="hero">
     <div class="card hero-main" id="monthCard">
       <div class="eyebrow">Résultats KDP</div>
-      <h1><span id="yearTitle">2026 ▾</span> <span id="monthTitle">Octobre ▾</span></h1>
+      <h1><span id="yearTitle">2026 ▾</span> <span id="monthTitle">Novembre ▾</span></h1>
       <div class="picker" id="monthPicker"></div>
       <div class="picker" id="yearPicker" style="left:auto;right:12px"></div>
     </div>
@@ -43,7 +43,7 @@
 
   <section class="grid">
     <div class="card section top-section">
-      <h2 id="topTitle">Classement Octobre 2026</h2>
+      <h2 id="topTitle">Classement Novembre 2026</h2>
       <div class="toggle" id="rankToggle"><button data-m="mois">Ce mois-ci</button><button data-m="annee">Total année</button><button data-m="tout">Total général</button></div>
 <div class="top-list" id="topList"></div>
     </div>
@@ -112,7 +112,8 @@ const Y={
 ['Juillet',4558,2075,0,'2:635,1:559,0:360,4:327,12:310,8:281,7:247,5:220,15:216,10:216,3:178,6:147,14:133,16:128,11:122,9:114,17:93,13:52,20:39,19:38,23:34,69:19,26:18,27:16,29:16,24:13,28:5,38:5,51:5,37:5,59:4,31:3'],
 ['Août',2555,1801,0,'2:378,1:296,8:240,4:185,0:161,11:143,15:132,5:130,3:128,7:119,10:100,6:89,12:66,9:55,14:52,20:49,13:38,19:38,17:38,16:31,69:19,23:13,29:10,27:8,24:6,51:5,28:5,62:4'],
 ['Septembre',4028,2410,0,'1:524,2:367,4:327,8:276,0:266,3:255,6:252,7:228,5:225,10:194,11:169,9:142,14:119,16:112,17:105,12:104,13:100,15:79,19:62,23:38,20:29,27:20,37:10,25:8,50:6,38:5,69:5'],
-['Octobre',3793,2337,0,'0:358,1:340,2:286,3:257,4:256,5:243,6:235,7:228,8:215,9:204,10:200,11:122,12:110,13:105,14:100,15:98,16:76,17:76,18:59,19:57,20:44,21:25,22:20,23:17,24:13,25:11,26:11,27:8,28:5,29:5,30:5,31:3']
+['Octobre',3793,2337,0,'0:358,1:340,2:286,3:257,4:256,5:243,6:235,7:228,8:215,9:204,10:200,11:122,12:110,13:105,14:100,15:98,16:76,17:76,18:59,19:57,20:44,21:25,22:20,23:17,24:13,25:11,26:11,27:8,28:5,29:5,30:5,31:3'],
+['Novembre',5736,3745,0,'2:595,9:450,0:437,1:367,10:363,3:351,4:342,18:333,8:331,5:306,6:304,7:266,14:194,13:159,11:143,12:98,22:93,19:85,15:67,27:64,17:59,30:57,16:56,46:33,47:29,25:23,20:20,39:17,21:17,63:15,31:14,23:13,40:12,45:6,41:6,37:5,26:4']
 ]}
 };
 Object.values(Y).forEach(y=>y.m.forEach(m=>{m[4]=m[4]?m[4].split(',').map(s=>{const p=s.split(':');return [N[p[0]],+p[1]]}):[]}));
@@ -120,7 +121,7 @@ Object.values(Y).forEach(y=>y.m.forEach(m=>{m[4]=m[4]?m[4].split(',').map(s=>{co
 const YEARS=Object.keys(Y).sort();
 const euro=new Intl.NumberFormat('fr-FR',{style:'currency',currency:'EUR',maximumFractionDigits:0});
 const percent=new Intl.NumberFormat('fr-FR',{style:'percent',minimumFractionDigits:2,maximumFractionDigits:2});
-let currentYear='2026',currentIndex=9;
+let currentYear='2026',currentIndex=10;
 const $=id=>document.getElementById(id);
 const months=yr=>Y[yr].m;
 function current(){return months(currentYear)[currentIndex]}
